@@ -1,1 +1,0 @@
-A Front-End Developer Capstone/ Medical Appt. Booking website project - (5)Pages: Sign Up, Login, Reviews, Book Appointment, and Home - Specialty Doctor Cards needed

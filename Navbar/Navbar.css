@@ -1,0 +1,32 @@
+/* Style the navigation bar */
+.navbar {
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+/* Style the navigation links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style each link item */
+.nav-links li {
+    margin-right: 20px;
+}
+
+/* Style the anchor tags */
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Change link color on hover */
+.nav-links li a:hover {
+    color: #3685fb;
+}

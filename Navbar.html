@@ -11,26 +11,69 @@
 <body>
     <header>
         <nav>
+
             <!-- Navigation logo section -->
             <div class="nav__logo">
+
                 <!-- Link to home page -->
                     <a href="/">
                         <img src="" alt="burgundy heart with heart monitor spikes" />
                     </a>
+
             <!-- Navigation icon section with an onClick event -->
             <div class="nav__icon" onClick={handleClick}>
+
                 <!-- Font Awesome icon for burger menu -->
                 <i class="fa fa-times fa fa-bars"></i>
+
             </div>
-            <ul>
-                <li><a href="" target="">Home</a></li>
-                <li><a href="" target="">Appointments</a></li>
-                <li><a href="" target="">Health Blog</a></li>
-                <li><a href="" target="">Reviews</a></li>
-                <li><a href="" target="">Login</a></li>
-                <li><a href="" target="">SignUp</a></li>
+
+            <ul class="nav__links active">
+                <li class="nav-link">
+                    <a href="../Landing_Page/LandingPage.html">Home</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#">Appointments</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#">Health Blog</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#">Reviews</a>
+                </li>
+                <li class="nav-link">
+                    <a href="../Login/Login.html">
+                       <button class="btn1">Sign Up</button> 
+                    </a>
+                </li>
+                <li class="nav-link">
+                    <a href="../Sign_Up/Sign_Up.html">
+                        <button class="btn1">Login</button>
+                    </a>
+                </li>
             </ul>
         </nav>
+        <script>
+            // Define handleClick function to toggle navigation menu
+                function handleClick() {
+                    const navLinks = document.querySelector(".nav__links");
+                    const navIcon = document.querySelector(".nav__icon i")
+
+                    // Toggle the 'active' class on the navigation links
+                    // classList returns the CSS classnames of an elm
+                    // If it exists, it removes it, if it doesn't, it adds it
+                    navLinks.classList.toggle("active");
+
+                    //  Toggle the Font Awesome icons (bars and times)
+                    if (navlinks.classList.contains("active")) {
+                        navIcon.classList.remove("fa-bars");
+                        navIcon.classList.add("fa-times");
+                    } else {
+                        navIcon.classList.remove("fa-times");
+                        navIcon.classList.add("fa-bars");
+                    }
+                } 
+        </script>
     </header>
 </body>
 </html>

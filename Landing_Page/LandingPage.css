@@ -1,3 +1,11 @@
+:root {
+    --color-primary: #88304E;
+    --color-secondary: #A45771;
+    --color-primary-text: #fff;
+    --color-secondary-text: #000;
+    --color-background: #88304dc1;
+}
+
 * {
     margin: 0;
     font-family: "Poppins", sans-serif;

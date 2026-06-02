@@ -1,6 +1,7 @@
 :root {
     --color-primary: #88304E;
     --color-secondary: #A45771;
+    --color-tertiary: #80616B;
     --color-primary-text: #fff;
     --color-secondary-text: #000;
     --color-background: #88304dc1;
@@ -38,7 +39,7 @@
     font-weight: 300;
     text-align: center;
     padding: 12px 14rem;
-    color:var(--color-secondary);
+    color:var(--color-tertiary);
 }
 
 .hero-section .button {

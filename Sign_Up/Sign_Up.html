@@ -13,7 +13,7 @@
             <p>Already a member? <span><a id="login-link" href="../Login/Login.html">Login</a></span></p>
             <div id="input-fields-container">
                 <label for="role">Role</label>
-                    <select id="role" required>
+                    <select name="role" id="role" required multiple>
                         <option value="select role" disabled>Select Role</option>
                         <option value="doctor">Doctor</option>
                         <option value="patient">Patient</option>
@@ -34,7 +34,8 @@
                 <div id="form-buttons">
                     <input type="submit" id="submit" value="submit">
                     <input type="reset" id="reset" value="reset">
-                </div>
+               </div>
+            </div>
         </form>
     </main>
 </body>

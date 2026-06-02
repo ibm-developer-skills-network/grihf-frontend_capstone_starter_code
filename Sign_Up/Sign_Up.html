@@ -7,13 +7,31 @@
 </head>
 <body>
     <main>
-        <form action="">
-            <label for="">
-                <select>
+        <form action="#" method="post">
+            <h1>Sign Up</h1>
+            <p>Already a member? <a href="../Login.html">Login</a></p>
+            <label for="role">Role</label>
+                <select id="role">
+                    <option value="select role" disabled>Select Role</option>
                     <option value="doctor">Doctor</option>
                     <option value="patient">Patient</option>
                 </select>
-            </label><label for=""></label><label for=""></label><label for=""></label><label for=""></label></form>
+
+            <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+            <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+            <label for="password">Password</label>
+                <input type="password" id="password" name="password">
+
+            <input type="submit" id="submit" value="submit">
+            <input type="reset" id="reset" value="reset">
+        </form>
     </main>
 </body>
 </html>

@@ -13,23 +13,23 @@
             <p>Already a member? <span><a id="login-link" href="../Login/Login.html">Login</a></span></p>
             <div id="input-fields-container">
                 <label for="role">Role</label>
-                    <select id="role">
+                    <select id="role" required>
                         <option value="select role" disabled>Select Role</option>
                         <option value="doctor">Doctor</option>
                         <option value="patient">Patient</option>
                     </select>
 
                 <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
                 <label for="phone">Phone</label>
-                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
 
                 <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
                 <label for="password">Password</label>
-                    <input type="password" id="password" name="password" placeholder="Enter your password">
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
 
                 <div id="form-buttons">
                     <input type="submit" id="submit" value="submit">

@@ -1,0 +1,99 @@
+:root {
+    --color-primary: #88304E;
+    --color-secondary: #A45771;
+    --color-tertiary: #80616B;
+    --color-primary-text: #fff;
+    --color-secondary-text: #000;
+    --color-background: #4C2D44;
+}
+
+@font-face {
+    font-family: momo-trust-display;
+    src: url('../fonts/MomoTrustDisplay-Regular.ttf');
+}
+
+@font-face {
+    font-family: kodchasan;
+    src: url('../fonts/Kodchasan-Regular.ttf');
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--color-background);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-primary-text);
+    width: 33%;
+    border-radius: 2em;
+    padding: 1em;
+}
+
+form p,
+input {
+    font-family: kodchasan, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+form h1, 
+form a#login-link {
+    color: var(--color-primary);
+}
+
+form h1, 
+form a#login-link,
+label,
+div#form-buttons input {
+    font-family: momo-trust-display, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+form a#login-link {
+    text-decoration: none;
+}
+
+form div#input-fields-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+select {
+    background-color: #f4f4f4;
+}
+
+input,
+select {
+    height: 3em;
+    border: 1px solid var(--color-primary);
+    border-radius: 10px;
+}
+
+div#form-buttons {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2em;
+    gap: 0.5em;
+}
+
+div#form-buttons input {
+    border: none;
+    border-radius: 10px;
+}
+
+div#form-buttons input[type="submit"] {
+    background-color: var(--color-primary);
+    color: var(--color-primary-text);
+}

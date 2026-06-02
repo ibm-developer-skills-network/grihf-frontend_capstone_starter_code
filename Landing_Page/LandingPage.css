@@ -12,6 +12,7 @@
     font-family: "Poppins", sans-serif;
     box-sizing: border-box;
 }
+
 .hero-section {
     height: 100vh;
     padding-top: 15rem;
@@ -64,8 +65,6 @@
 }
 
 
-
-
 ul {
     list-style: none;
 }
@@ -81,8 +80,6 @@ h2 {
     margin: 15px 0;
 }
 
-
-
 button {
     transition: all 0.5s ease-in-out;
     font-size: 1em;
@@ -92,11 +89,9 @@ button {
     margin-top: 10px;
 }
 
-
 .button:hover {
     transform: scale(0.98);
 }
-
 
 @media screen and (max-width:980px) {
     .hero-section h1 {
@@ -134,8 +129,6 @@ button {
     }
 
 }
-
-
 
 button,
 a,

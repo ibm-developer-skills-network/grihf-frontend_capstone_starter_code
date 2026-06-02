@@ -28,7 +28,7 @@
     font-weight: 900;
 }
 .text-gradient {
-    background: linear-gradient(45deg,#2190FF 2.34%,#b673f8 100.78%);
+    background: linear-gradient(45deg,var(--color-primary) 2.34%,var(--color-primary-text) 100.78%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -38,13 +38,13 @@
     font-weight: 300;
     text-align: center;
     padding: 12px 14rem;
-    color:#969BA5;
+    color:var(--color-secondary);
 }
 
 .hero-section .button {
     padding: 0.7rem 2rem;
     border-radius: 25px;
-    background-color: #2190FF;
+    background-color: var(--color-primary);
     color: #fff;
     border: 1px solid transparent;
     width: 15%;
@@ -159,8 +159,8 @@ li {
     filter: blur(60px);
 }
 
-.blue {
-    background-color: #2937a392;
+.burgundy {
+    background-color: var(--color-background);
     position: absolute;
     top:0;
     left: 0;
@@ -171,8 +171,8 @@ li {
     width: 200px;
     animation: blobani 8s infinite ease;
 }
-.blue1 {
-    background-color: #2937a392;
+.burgundy1 {
+    background-color: var(--color-background);
     position: absolute;
     top:0;
     left: 0;
@@ -184,7 +184,7 @@ li {
     animation: blobani 8s infinite ease;
 }
   
-  
+/* Blob Animation */
   @keyframes blobani {
     0% {top: 0; left: 0; transform: scale(1);}
     30% {top: 0; left: 0; transform: scale(1.2);}

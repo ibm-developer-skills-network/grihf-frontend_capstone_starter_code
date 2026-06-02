@@ -100,7 +100,8 @@ button {
     margin-top: 10px;
 }
 
-.button:hover {
+.button:hover,
+.button:focus {
     transform: scale(0.98);
 }
 

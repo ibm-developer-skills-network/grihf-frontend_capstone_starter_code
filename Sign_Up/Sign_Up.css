@@ -38,7 +38,7 @@ form {
     flex-direction: column;
     align-items: center;
     background-color: var(--color-primary-text);
-    width: 33%;
+    width: 50%;
     border-radius: 2em;
     padding: 1em;
 }

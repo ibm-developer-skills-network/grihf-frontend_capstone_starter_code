@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="icon" href="/stay-healthy-logo.png" />
+    <link rel="stylesheet" href="./Navbar.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+</head>
+
+<body>
+    <header>
+        <nav>
+
+            <!-- Navigation logo section -->
+            <div class="nav__logo">
+
+                <!-- Link to home page -->
+                    <a href="/">
+                        <img id="logo" src="../stay-healthy-logo.png" alt="burgundy heart with heart monitor spikes" />
+                    </a>
+                </div>
+            <!-- Navigation icon section with an onClick event -->
+            <div class="nav__icon" onClick={handleClick}>
+
+                <!-- Font Awesome icon for burger menu -->
+                <i aria-label="hamburger menu" role="img" class="fa fa-times fa fa-bars"></i>
+
+            </div>
+
+            <ul class="nav__links active">
+                <li class="nav-link">
+                    <a href="../Landing_Page/LandingPage.html">Home</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#">Appointments</a>
+                </li>
+                <li class="nav-link">
+                    <a href="../Login/Login.html">
+                       <button class="btn1">Sign Up</button> 
+                    </a>
+                </li>
+                <li class="nav-link">
+                    <a href="../Sign_Up/Sign_Up.html">
+                        <button class="btn1">Login</button>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <script>
+            // Define handleClick function to toggle navigation menu
+                function handleClick() {
+                    const navLinks = document.querySelector(".nav__links");
+                    const navIcon = document.querySelector(".nav__icon i")
+
+                    // Toggle the 'active' class on the navigation links
+                    // classList returns the CSS classnames of an elm
+                    // If it exists, it removes it, if it doesn't, it adds it
+                    navLinks.classList.toggle("active");
+
+                    //  Toggle the Font Awesome icons (bars and times)
+                    if (navlinks.classList.contains("active")) {
+                        navIcon.classList.remove("fa-bars");
+                        navIcon.classList.add("fa-times");
+                    } else {
+                        navIcon.classList.remove("fa-times");
+                        navIcon.classList.add("fa-bars");
+                    }
+                } 
+        </script>
+    </header>
+</body>
+</html>
